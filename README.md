@@ -1,4 +1,4 @@
-## Hi, I'm Aariff 👋
+<img src="assets/banner.svg" width="100%" alt="Aariff M - I build free tools that do the job of paid software"/>
 
 ### ⭐ Featured project: [Illustration Automation](https://github.com/aariffaf/Illustration-Automation)
 
